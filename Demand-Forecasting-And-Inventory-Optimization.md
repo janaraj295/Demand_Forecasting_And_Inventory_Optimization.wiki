@@ -2,8 +2,9 @@ Welcome to the Demand_Forecasting_And_Inventory_Optimization wiki!
 
 The business operates in a highly dynamic and competitive market, where customer demand for products fluctuates significantly over time. This creates challenges in accurately predicting future demand and efficiently managing inventory levels. The current demand forecasting and inventory optimization processes are not effectively meeting the needs of the business, leading to issues such as excess inventory, stockouts, increased holding costs, and missed sales opportunities. There is a need to improve the accuracy of demand forecasting and optimize inventory levels to enhance operational efficiency, reduce costs, and maximize customer satisfaction.
 
-# DATA_The target (or response) is the went_on_backorder variable. To model and predict the target, we’ll use the other features, which include:
+# DATA
 
+The target (or response) is the went_on_backorder variable. To model and predict the target, we’ll use the other features, which include:
 sku – Random ID for the product
 national_inv – Current inventory level for the part
 lead_time – Transit time for product (if available)
